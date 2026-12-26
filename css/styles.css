@@ -278,6 +278,11 @@ h3,
     height: 100%
 }
 
+.industry-showcase-card {
+    background: #eef4fb;
+    border-color: #d9e4f0
+}
+
 .project-visual {
     height: 260px;
     display: flex;
